@@ -14,4 +14,4 @@ This track houses applied engineering research, deep-dive technical articles, CA
 
 ---
 
-> **Note for Contributors:** All submitted scripts and technical articles must be original, reproducible, compatible with the repository's [MIT License](../LICENSE), and compliant with the [Platform Charter](../CONTRIBUTING.md).
+> **Note for Contributors:** All submitted scripts and technical articles must be original, reproducible, compatible with the repository's [MIT License](https://github.com/pulse-pl/pulse-database/blob/main/LICENSE), and compliant with the [Platform Charter](../CONTRIBUTING.md).
