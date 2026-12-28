@@ -1,0 +1,4 @@
+﻿tools/share_by_pulse/.cache_sha256.json
+tools/share_by_pulse/build/
+tools/share_by_pulse/dist/
+tools/share_by_pulse/*.spec
