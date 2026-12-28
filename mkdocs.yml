@@ -19,7 +19,6 @@ theme:
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
-
     # Dark mode
     - scheme: slate
       primary: teal
@@ -33,6 +32,13 @@ theme:
     - search.highlight
     - content.code.copy
 
+nav:
+  - Home: README.md
+  - 01. Industry Overview: 01-industry-overview/README.md
+  - 02. Career Guides: 02-career-guides/README.md
+  - 03. Articles & Automation: 03-articles-automation/README.md
+  - Contributing Charter: CONTRIBUTING.md
+
 plugins:
   - search
   - i18n:
@@ -42,24 +48,18 @@ plugins:
       reconfigure_search: true
       languages:
         - locale: en
-          default: true
           name: English
+          default: true
           build: true
-          nav:
-            - Home: README.md
-            - 01. Industry Overview: 01-industry-overview/README.md
-            - 02. Career Guides: 02-career-guides/README.md
-            - 03. Articles & Automation: 03-articles-automation/README.md
-            - Contributing Charter: CONTRIBUTING.md
         - locale: ru
           name: Русский
           build: true
-          nav:
-            - Главная: README.ru.md
-            - Обзор отрасли: 01-industry-overview/README.ru.md
-            - Гайды по карьере: 02-career-guides/README.ru.md
-            - Статьи и автоматизация: 03-articles-automation/README.ru.md
-            - Устав участников: CONTRIBUTING.ru.md
+          nav_translations:
+            Home: Главная
+            01. Industry Overview: Обзор отрасли
+            02. Career Guides: Гайды по карьере
+            03. Articles & Automation: Статьи и автоматизация
+            Contributing Charter: Устав участников
 
 markdown_extensions:
   - admonition
@@ -68,6 +68,6 @@ markdown_extensions:
   - toc:
       permalink: true
 
-copyright: Copyright &copy; 2026 P.U.L.S.E. — Public Utilities & Linear Structures Engineering
+copyright: Copyright 2026 P.U.L.S.E. — Public Utilities & Linear Structures Engineering
 
 
