@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -35,6 +36,32 @@ class SharePulsePipeline:
         self.cache_path = self.repo_root / "tools" / "share_by_pulse" / ".cache_sha256.json"
         self.glossary_path = self.repo_root / "scripts" / "glossary.json"
         self.translate_script = self.repo_root / "scripts" / "translate.py"
+
+    def _python_cmd(self) -> list[str]:
+        if not getattr(sys, "frozen", False):
+            return [sys.executable]
+
+        candidates = [
+            self.repo_root / ".venv" / "Scripts" / "python.exe",
+            self.repo_root / "venv" / "Scripts" / "python.exe",
+            Path.home() / "AppData" / "Local" / "Programs" / "Python" / "Python315" / "python.exe",
+            Path.home() / "AppData" / "Local" / "Programs" / "Python" / "Python314" / "python.exe",
+            Path.home() / "AppData" / "Local" / "Programs" / "Python" / "Python313" / "python.exe",
+            Path.home() / "AppData" / "Local" / "Programs" / "Python" / "Python312" / "python.exe",
+            Path.home() / "AppData" / "Local" / "Programs" / "Python" / "Python311" / "python.exe",
+        ]
+        for candidate in candidates:
+            if candidate.exists():
+                return [str(candidate)]
+
+        for cmd_name in ("python", "python3", "py"):
+            found = shutil.which(cmd_name)
+            if found:
+                if cmd_name == "py":
+                    return [found, "-3"]
+                return [found]
+
+        raise PipelineError("Python executable not found for running scripts/translate.py.")
 
     def _run(self, args: list[str], stop_event=None) -> str:
         self.log(f"$ {' '.join(args)}")
@@ -108,6 +135,7 @@ class SharePulsePipeline:
         if not self.translate_script.exists():
             raise PipelineError(f"Translation script not found: {self.translate_script}")
 
+        python_cmd = self._python_cmd()
         glossary_hash = (
             self._sha256_file(self.glossary_path) if self.glossary_path.exists() else "none"
         )
@@ -138,7 +166,7 @@ class SharePulsePipeline:
             self.log(f"[RUN] {rel} -> {', '.join(langs_to_run)}")
             self._run(
                 [
-                    sys.executable,
+                    *python_cmd,
                     str(self.translate_script),
                     str(src),
                     "--langs",
