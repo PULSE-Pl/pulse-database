@@ -1,0 +1,20 @@
+{
+  "do_not_translate": [
+    "P.U.L.S.E.",
+    "AASHTO",
+    "DMRB",
+    "RTA",
+    "Eurocodes",
+    "GOST",
+    "SP",
+    "MIT License",
+    "CAD",
+    "BIM",
+    "ISO 639-1"
+  ],
+  "preferred_terms": {
+    "subgrade": "земляное полотно / subgrade",
+    "alignment": "трасса / alignment",
+    "linear infrastructure": "линейная инфраструктура"
+  }
+}
