@@ -87,15 +87,19 @@ plugins:
             02. Career Guides: 02. Гайды по карьере
             03. Articles & Automation: 03. Статьи и автоматизация
             Contributing Charter: Устав участников
-        - locale: ar
-          name: العربية
-          build: true
-          nav_translations:
-            Home: الرئيسية
-            01. Industry Overview: 01. نظرة عامة على الصناعة
-            02. Career Guides: 02. أدلة المسار المهني
-            03. Articles & Automation: 03. المقالات والأتمتة
-            Contributing Charter: ميثاق المساهمة
+         - locale: ar
+           name: العربية
+           build: true
+           config:
+             theme:
+               language: ar
+               direction: rtl
+           nav_translations:
+             Home: الرئيسية
+             1. Industry Overview: 01. نظرة عامة على الصناعة
+             2. Career Guides: 02. أدلة المسار المهني
+             3. Articles & Automation: 03. المقالات والأتمتة
+             Contributing Charter: ميثاق المساهمة
         - locale: de
           name: Deutsch
           build: true
