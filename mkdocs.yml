@@ -51,15 +51,87 @@ plugins:
           name: English
           default: true
           build: true
+        - locale: ja
+          name: 日本語
+          build: true
+          nav_translations:
+            Home: ホーム
+            01. Industry Overview: 01. 業界概要
+            02. Career Guides: 02. キャリアガイド
+            03. Articles & Automation: 03. 記事と自動化
+            Contributing Charter: 貢献憲章
+        - locale: ko
+          name: 한국어
+          build: true
+          nav_translations:
+            Home: 홈
+            01. Industry Overview: 01. 산업 개요
+            02. Career Guides: 02. 커리어 가이드
+            03. Articles & Automation: 03. 기사 및 자동화
+            Contributing Charter: 기여 헌장
+        - locale: zh
+          name: 中文
+          build: true
+          nav_translations:
+            Home: 首页
+            01. Industry Overview: 01. 行业概览
+            02. Career Guides: 02. 职业指南
+            03. Articles & Automation: 03. 文章与自动化
+            Contributing Charter: 贡献章程
         - locale: ru
           name: Русский
           build: true
           nav_translations:
             Home: Главная
-            01. Industry Overview: Обзор отрасли
-            02. Career Guides: Гайды по карьере
-            03. Articles & Automation: Статьи и автоматизация
+            01. Industry Overview: 01. Обзор отрасли
+            02. Career Guides: 02. Гайды по карьере
+            03. Articles & Automation: 03. Статьи и автоматизация
             Contributing Charter: Устав участников
+        - locale: ar
+          name: العربية
+          build: true
+          nav_translations:
+            Home: الرئيسية
+            01. Industry Overview: 01. نظرة عامة على الصناعة
+            02. Career Guides: 02. أدلة المسار المهني
+            03. Articles & Automation: 03. المقالات والأتمتة
+            Contributing Charter: ميثاق المساهمة
+        - locale: de
+          name: Deutsch
+          build: true
+          nav_translations:
+            Home: Startseite
+            01. Industry Overview: 01. Branchenüberblick
+            02. Career Guides: 02. Karriereleitfäden
+            03. Articles & Automation: 03. Artikel & Automatisierung
+            Contributing Charter: Beitragscharta
+        - locale: fr
+          name: Français
+          build: true
+          nav_translations:
+            Home: Accueil
+            01. Industry Overview: 01. Aperçu du secteur
+            02. Career Guides: 02. Guides de carrière
+            03. Articles & Automation: 03. Articles et automatisation
+            Contributing Charter: Charte de contribution
+        - locale: es
+          name: Español
+          build: true
+          nav_translations:
+            Home: Inicio
+            01. Industry Overview: 01. Panorama de la industria
+            02. Career Guides: 02. Guías de carrera
+            03. Articles & Automation: 03. Artículos y automatización
+            Contributing Charter: Carta de contribución
+        - locale: pt
+          name: Português
+          build: true
+          nav_translations:
+            Home: Início
+            01. Industry Overview: 01. Visão geral do setor
+            02. Career Guides: 02. Guias de carreira
+            03. Articles & Automation: 03. Artigos e automação
+            Contributing Charter: Carta de contribuição
 
 markdown_extensions:
   - admonition
